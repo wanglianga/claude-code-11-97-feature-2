@@ -143,3 +143,36 @@ ul.tight li { margin: 3px 0; }
 .event-log div { padding: 2px 0; }
 .sub-card { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; margin: 8px 0; background: #fcfdff; }
 .back-link { margin-bottom: 12px; display: inline-block; }
+
+/* ---- 共有财产委托 ---- */
+button.small { padding: 4px 10px; font-size: 12px; margin: 2px 4px 2px 0; }
+.mandate-card { padding: 14px 16px; margin: 12px 0; background: #fff; }
+.draft-edit { margin-top: 10px; padding: 10px; border: 1px dashed var(--border); border-radius: 8px; background: #fafbfe; }
+.action-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
+
+.threshold-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 10px 0; }
+@media (max-width: 900px) { .threshold-grid { grid-template-columns: 1fr; } }
+.threshold-box { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; background: #fafbfd; }
+.threshold-box.ok { border-color: #9fd8bd; background: #f1faf5; }
+.threshold-box.bad { border-color: #f0b4ae; background: #fdf4f3; }
+.th-head { display: flex; justify-content: space-between; font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+.threshold-box.ok .th-head span { color: var(--ok); }
+.threshold-box.bad .th-head span { color: var(--danger); }
+.th-num { font-size: 12px; color: var(--muted); margin-top: 5px; font-variant-numeric: tabular-nums; }
+.bar { position: relative; height: 10px; border-radius: 999px; background: #e7eaf2; overflow: visible; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--primary); transition: width .25s; }
+.threshold-box.ok .bar-fill { background: var(--ok); }
+.threshold-box.bad .bar-fill { background: #d98a81; }
+.bar-mark { position: absolute; top: -2px; bottom: -2px; left: 66.6667%; width: 2px; background: #344054; opacity: .55; }
+.verdict { border-radius: 8px; padding: 8px 12px; font-weight: 600; font-size: 13px; margin: 6px 0; }
+.verdict.ok { background: #e6f6ee; color: var(--ok); }
+.verdict.wait { background: #fdf3e3; color: var(--warn); }
+
+.cert-box { margin-top: 8px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: #fcfdff; }
+.exit-row { padding: 8px 4px; border-bottom: 1px dashed var(--border); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.timing-row { padding: 8px 0; border-bottom: 1px dashed var(--border); font-size: 13px; display: flex; flex-direction: column; gap: 2px; }
+.row-inactive { opacity: .55; }
+.event-line { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; border-bottom: 1px dotted #eef0f5; }
+
+.inline-form input, .inline-form select { margin-right: 6px; }
+select { padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 13px; background: #fff; }

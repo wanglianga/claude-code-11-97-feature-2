@@ -17,6 +17,7 @@ api.interceptors.response.use(
     } else if (detail && typeof detail === 'object') {
       error.message = detail.message || '请求失败'
       error.conflicts = detail.conflicts
+      error.overlaps = detail.overlaps
     } else if (typeof detail === 'string') {
       error.message = detail
     } else {

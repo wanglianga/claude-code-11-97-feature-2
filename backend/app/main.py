@@ -2,11 +2,12 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from .config import get_settings
-from .database import Base, engine
+from .database import Base, engine, ensure_pg_enum_values
 from .routers import (
     auth_router,
     batches_router,
     claims_router,
+    coownership_router,
     corrections_router,
     offers_router,
     payments_router,
@@ -37,11 +38,13 @@ app.include_router(offers_router.router)
 app.include_router(batches_router.router)
 app.include_router(payments_router.router)
 app.include_router(corrections_router.router)
+app.include_router(coownership_router.router)
 
 
 @app.on_event("startup")
 def on_startup() -> None:
     Base.metadata.create_all(bind=engine)
+    ensure_pg_enum_values()
 
 
 @app.get("/health")

@@ -55,3 +55,58 @@ export function tag(map, key) {
   const entry = map[key] || [key, 'tag-gray']
   return { text: entry[0], cls: entry[1] }
 }
+
+// ---------------------------------------------------------------------------
+// 共有财产委托办理
+// ---------------------------------------------------------------------------
+
+export const ROSTER_STATUS = {
+  draft: ['名册登记中', 'tag-gray'],
+  frozen: ['事故日名册已冻结', 'tag-blue'],
+  disputed: ['名册争议待裁定', 'tag-red'],
+}
+
+export const MANDATE_STATUS = {
+  draft: ['议案草稿', 'tag-gray'],
+  voting: ['逐人表决中', 'tag-amber'],
+  authorized: ['双门槛达成·已授权', 'tag-purple'],
+  failed: ['未达双门槛·不通过', 'tag-red'],
+  accepted: ['受托人已接受和解', 'tag-blue'],
+  paid: ['修复专户已收款', 'tag-green'],
+  terminated: ['解约终止', 'tag-gray'],
+}
+
+export const CORRECTION_KIND = {
+  owner_identity: '更正业主身份',
+  owner_share: '更正共有份额',
+  add_owner: '补登遗漏业主',
+  remove_owner: '剔除误登业主',
+}
+
+export const CORRECTION_STATUS = {
+  pending: ['待裁定', 'tag-amber'],
+  approved: ['裁定成立·已更正', 'tag-green'],
+  rejected: ['裁定驳回', 'tag-red'],
+}
+
+export const BALLOT_STATUS = {
+  active: ['有效票', 'tag-green'],
+  withdrawn: ['生效前已撤票', 'tag-gray'],
+  voided: ['名册更正作废', 'tag-red'],
+}
+
+export const CAPACITY = {
+  self: '本人票',
+  proxy: '代理票',
+}
+
+export const EXIT_STATUS = {
+  requested: ['退出待解约处理', 'tag-amber'],
+  processed: ['已解约处理', 'tag-green'],
+}
+
+export const COMPONENT_KIND = {
+  roof: '屋顶',
+  exterior_wall: '外墙',
+  other: '其他构件',
+}
